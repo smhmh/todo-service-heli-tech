@@ -1,0 +1,10 @@
+# OS/editor
+.DS_Store
+.vscode
+.idea
+
+# Data volume
+postgres/
+
+# Local env
+.env
